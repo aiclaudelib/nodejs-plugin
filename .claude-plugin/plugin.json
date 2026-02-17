@@ -1,0 +1,9 @@
+{
+  "name": "nodejs-development",
+  "version": "1.0.0",
+  "description": "Comprehensive skill for Node.js backend development covering architecture, error handling, validation, testing, database patterns, security, API design, and TypeScript best practices",
+  "author": { "name": "Daniil Kuznetsov" },
+  "repository": "https://github.com/aiclaudelib/nodejs-plugin",
+  "license": "MIT",
+  "keywords": ["nodejs", "typescript", "backend", "api", "architecture", "testing", "validation", "security", "database", "express", "nestjs"]
+}
